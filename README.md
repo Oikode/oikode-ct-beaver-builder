@@ -21,3 +21,8 @@ Die Module rendern intern die `okcts_*`-Shortcodes der Suite – gleiche Daten, 
 ## Installation
 
 ZIP aus den [Releases](https://github.com/Oikode/oikode-ct-beaver-builder/releases) als Plugin hochladen.
+
+## Dokumentation
+
+- [Dokumentation (DE)](docs/DOKUMENTATION.de.md)
+- [Documentation (EN)](docs/DOCUMENTATION.en.md)
