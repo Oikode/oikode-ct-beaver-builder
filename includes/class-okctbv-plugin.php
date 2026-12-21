@@ -100,7 +100,7 @@ final class Plugin {
 	}
 
 	private static function suite_active(): bool {
-		return class_exists( 'Oikode\\CtSuite\\Plugin' );
+		return defined( 'OKCTS_VERSION' ) || function_exists( 'okcts_suite_version' ) || shortcode_exists( 'okcts_events' );
 	}
 
 	/**
