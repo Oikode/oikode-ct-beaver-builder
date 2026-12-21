@@ -1,0 +1,279 @@
+# oikode-ct-beaver-builder de_DE
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Show location"
+msgstr "Standort anzeigen"
+
+msgid "Show map link"
+msgstr "Karten-Link anzeigen"
+
+msgid "Show time"
+msgstr "Uhrzeit anzeigen"
+
+msgid "Time range (from – to)"
+msgstr "Zeitspanne (von – bis)"
+
+msgid "Show calendar name"
+msgstr "Kalendername anzeigen"
+
+msgid "Show services"
+msgstr "Dienste anzeigen"
+
+msgid "Show image"
+msgstr "Bild anzeigen"
+
+msgid "Show tags"
+msgstr "Tags anzeigen"
+
+msgid "Show description"
+msgstr "Beschreibung anzeigen"
+
+msgid "Description source"
+msgstr "Beschreibungsquelle"
+
+msgid "Appointment"
+msgstr "Termin"
+
+msgid "Event"
+msgstr "Veranstaltung"
+
+msgid "Both"
+msgstr "Beide"
+
+msgid "Auto"
+msgstr "Automatisch"
+
+msgid "Max. description characters (0 = 20 words)"
+msgstr "Max. Zeichen der Beschreibung (0 = 20 Wörter)"
+
+msgid "Max. description characters (0 = full)"
+msgstr "Max. Zeichen der Beschreibung (0 = vollständig)"
+
+msgid "Calendar IDs (comma separated)"
+msgstr "Kalender-IDs (kommagetrennt)"
+
+msgid "Tags (comma separated)"
+msgstr "Tags (kommagetrennt)"
+
+msgid "Sort order"
+msgstr "Sortierung"
+
+msgid "Ascending"
+msgstr "Aufsteigend"
+
+msgid "Descending"
+msgstr "Absteigend"
+
+msgid "Past events only (archive)"
+msgstr "Nur vergangene Termine (Archiv)"
+
+msgid "Date mode"
+msgstr "Datums-Modus"
+
+msgid "From now"
+msgstr "Ab jetzt"
+
+msgid "From today"
+msgstr "Ab heute"
+
+msgid "From (date, Y-m-d)"
+msgstr "Von (Datum, Y-m-d)"
+
+msgid "To (date, Y-m-d)"
+msgstr "Bis (Datum, Y-m-d)"
+
+msgid "Color mode"
+msgstr "Farbmodus"
+
+msgid "Auto (calendar colors)"
+msgstr "Automatisch (Kalenderfarben)"
+
+msgid "Calendar colors"
+msgstr "Kalenderfarben"
+
+msgid "Theme"
+msgstr "Theme"
+
+msgid "Custom"
+msgstr "Eigen"
+
+msgid "Accent color"
+msgstr "Akzentfarbe"
+
+msgid "Text color"
+msgstr "Textfarbe"
+
+msgid "Background color"
+msgstr "Hintergrundfarbe"
+
+msgid "Corner radius (px)"
+msgstr "Eckenradius (px)"
+
+msgid "Gap between items (px)"
+msgstr "Abstand zwischen Einträgen (px)"
+
+msgid "Custom CSS"
+msgstr "Eigenes CSS"
+
+msgid "CSS class"
+msgstr "CSS-Klasse"
+
+msgid "CT Events"
+msgstr "CT Termine"
+
+msgid "Upcoming events as list, grid or carousel"
+msgstr "Kommende Termine als Liste, Raster oder Karussell"
+
+msgid "Layout"
+msgstr "Layout"
+
+msgid "List"
+msgstr "Liste"
+
+msgid "Grid"
+msgstr "Raster"
+
+msgid "Carousel"
+msgstr "Karussell"
+
+msgid "Number of events"
+msgstr "Anzahl Termine"
+
+msgid "List style"
+msgstr "Listen-Stil"
+
+msgid "Modern"
+msgstr "Modern"
+
+msgid "Compact"
+msgstr "Kompakt"
+
+msgid "Minimal"
+msgstr "Minimal"
+
+msgid "Grid style"
+msgstr "Raster-Stil"
+
+msgid "Carousel variant"
+msgstr "Karussell-Variante"
+
+msgid "Cards"
+msgstr "Karten"
+
+msgid "Full width"
+msgstr "Volle Breite"
+
+msgid "Peek"
+msgstr "Peek"
+
+msgid "Autoplay (seconds, 0 = off)"
+msgstr "Autoplay (Sekunden, 0 = aus)"
+
+msgid "Columns"
+msgstr "Spalten"
+
+msgid "Month separators"
+msgstr "Monats-Trenner"
+
+msgid "Event info \/ click action"
+msgstr "Termin-Info \/ Klick-Aktion"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Inline"
+msgstr "Inline"
+
+msgid "Info icon"
+msgstr "Info-Icon"
+
+msgid "Tooltip"
+msgstr "Tooltip"
+
+msgid "Modal on click"
+msgstr "Modal bei Klick"
+
+msgid "None"
+msgstr "Keine"
+
+msgid "CT Calendar"
+msgstr "CT Kalender"
+
+msgid "Month, week or day calendar view"
+msgstr "Kalenderansicht (Monat\/Woche\/Tag)"
+
+msgid "View"
+msgstr "Ansicht"
+
+msgid "Month"
+msgstr "Monat"
+
+msgid "Week"
+msgstr "Woche"
+
+msgid "Day"
+msgstr "Tag"
+
+msgid "Anchor date (Y-m-d, empty = today)"
+msgstr "Anker-Datum (Y-m-d, leer = heute)"
+
+msgid "Default (tooltip)"
+msgstr "Standard (Tooltip)"
+
+msgid "CT Countdown"
+msgstr "CT Countdown"
+
+msgid "Countdown to the next event"
+msgstr "Countdown zum nächsten Termin"
+
+msgid "Style"
+msgstr "Stil"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "Card"
+msgstr "Karte"
+
+msgid "Ring"
+msgstr "Ring"
+
+msgid "Banner"
+msgstr "Banner"
+
+msgid "Split"
+msgstr "Split"
+
+msgid "Event ID (0 = next event)"
+msgstr "Termin-ID (0 = nächster Termin)"
+
+msgid "CT Groups"
+msgstr "CT Gruppen"
+
+msgid "ChurchTools groups as grid or list"
+msgstr "ChurchTools-Gruppen als Raster oder Liste"
+
+msgid "Group IDs (comma separated, empty = all)"
+msgstr "Gruppen-IDs (kommagetrennt, leer = alle)"
+
+msgid "Show meeting time"
+msgstr "Treffzeit anzeigen"
+
+msgid "Show leaders"
+msgstr "Leiter anzeigen"
+
+msgid "Yes"
+msgstr "Ja"
+
+msgid "No"
+msgstr "Nein"
+
+msgid "Oikode ChurchTools"
+msgstr "Oikode ChurchTools"
+
+msgid "General"
+msgstr "Allgemein"
+

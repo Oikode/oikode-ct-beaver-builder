@@ -1,0 +1,126 @@
+<?php
+/**
+ * Plugin: Bootstrap + Abhängigkeitsprüfung.
+ *
+ * @package Oikode\CtBeaver
+ */
+
+namespace Oikode\CtBeaver;
+
+defined( 'ABSPATH' ) || exit;
+
+final class Plugin {
+
+	private static ?Plugin $instance = null;
+
+	private const MODULES = [
+		'events'    => EventsModule::class,
+		'calendar'  => CalendarModule::class,
+		'countdown' => CountdownModule::class,
+		'groups'    => GroupsModule::class,
+	];
+
+	private function __construct() {}
+
+	public static function instance(): Plugin {
+		if ( null === self::$instance ) {
+			self::$instance = new self();
+		}
+		return self::$instance;
+	}
+
+	public function run(): void {
+		add_action( 'plugins_loaded', [ $this, 'load_textdomain' ] );
+		add_action( 'init', [ $this, 'register_modules' ] );
+		add_action( 'admin_notices', [ $this, 'maybe_dependency_notice' ] );
+	}
+
+	public function load_textdomain(): void {
+		load_plugin_textdomain( 'oikode-ct-beaver-builder', false, dirname( plugin_basename( OKCTBV_FILE ) ) . '/languages' );
+	}
+
+	/**
+	 * Module registrieren – nur wenn Beaver Builder + Suite aktiv sind.
+	 */
+	public function register_modules(): void {
+		if ( ! class_exists( 'FLBuilder' ) || ! self::suite_active() ) {
+			return;
+		}
+		foreach ( self::MODULES as $key => $class ) {
+			\FLBuilder::register_module( $class, self::module_settings( $key ) );
+		}
+	}
+
+	/**
+	 * Wandelt die neutralen Felddefinitionen in das Beaver-Settings-Format um.
+	 */
+	private static function module_settings( string $element_key ): array {
+		$el       = Fields::elements()[ $element_key ];
+		$sections = [];
+		foreach ( $el['fields'] as $key => $def ) {
+			$section = strtolower( $def['group'] );
+			$field   = [ 'label' => $def['label'] ];
+			switch ( $def['type'] ) {
+				case 'select':
+					$field['type']    = 'select';
+					$field['options'] = $def['options'];
+					$field['default'] = $def['default'];
+					break;
+				case 'yesno':
+					$field['type']    = 'select';
+					$field['options'] = [
+						'1' => __( 'Yes', 'oikode-ct-beaver-builder' ),
+						'0' => __( 'No', 'oikode-ct-beaver-builder' ),
+					];
+					$field['default'] = $def['default'];
+					break;
+				case 'color':
+					$field['type']       = 'color';
+					$field['show_reset'] = true;
+					break;
+				case 'textarea':
+					$field['type'] = 'textarea';
+					$field['rows'] = 6;
+					break;
+				default:
+					$field['type']    = 'text';
+					$field['default'] = $def['default'];
+			}
+			$sections[ $section ]['fields'][ $key ] = $field;
+		}
+		foreach ( $sections as $sec => &$s ) {
+			$s['title'] = ucfirst( $sec );
+		}
+		return [
+			'general' => [
+				'title'    => __( 'General', 'oikode-ct-beaver-builder' ),
+				'sections' => $sections,
+			],
+		];
+	}
+
+	private static function suite_active(): bool {
+		return class_exists( 'Oikode\\CtSuite\\Plugin' );
+	}
+
+	/**
+	 * Admin-Hinweis bei fehlender Suite oder fehlendem Beaver Builder.
+	 */
+	public function maybe_dependency_notice(): void {
+		if ( ! current_user_can( 'activate_plugins' ) ) {
+			return;
+		}
+		if ( ! self::suite_active() ) {
+			printf(
+				'<div class="notice notice-warning"><p>%s</p></div>',
+				esc_html__( 'Oikode ChurchTools Suite – Beaver Builder: Das Hauptplugin „Oikode ChurchTools Integration Suite" ist nicht aktiv – die Module rendern nichts.', 'oikode-ct-beaver-builder' )
+			);
+		}
+		if ( ! class_exists( 'FLBuilder' ) ) {
+			printf(
+				'<div class="notice notice-warning"><p>%s</p></div>',
+				esc_html__( 'Oikode ChurchTools Suite – Beaver Builder: Beaver Builder wurde nicht gefunden.', 'oikode-ct-beaver-builder' )
+			);
+		}
+	}
+}

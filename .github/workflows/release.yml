@@ -1,0 +1,32 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Create ZIP
+        run: |
+          mkdir -p release/oikode-ct-beaver-builder
+          cp -r includes languages *.php *.txt *.md LICENSE release/oikode-ct-beaver-builder/ 2>/dev/null || true
+          cd release
+          zip -r oikode-ct-beaver-builder.zip oikode-ct-beaver-builder
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v1
+        with:
+          files: release/oikode-ct-beaver-builder.zip
+          generate_release_notes: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
