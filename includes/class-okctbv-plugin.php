@@ -63,7 +63,7 @@ final class Plugin {
 			$field   = [ 'label' => $def['label'] ];
 			$dynamic = self::dynamic_options( $key );
 			if ( null !== $dynamic ) {
-				$field['type']         = 'select';
+				$field['type']         = 'button-group';
 				$field['options']      = $dynamic;
 				$field['multi-select'] = true;
 				$field['label']        = 'calendar' === $key
