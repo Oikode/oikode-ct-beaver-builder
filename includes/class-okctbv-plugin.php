@@ -56,6 +56,7 @@ final class Plugin {
 	 */
 	private static function module_settings( string $element_key ): array {
 		$el       = Fields::elements()[ $element_key ];
+		$toggles  = self::field_toggles( $element_key );
 		$sections = [];
 		foreach ( $el['fields'] as $key => $def ) {
 			$section = strtolower( $def['group'] );
@@ -86,6 +87,12 @@ final class Plugin {
 					$field['type']    = 'text';
 					$field['default'] = $def['default'];
 			}
+			if ( isset( $toggles[ $key ] ) ) {
+				$field['toggle'] = array_map(
+					fn( array $f ) => [ 'fields' => $f ],
+					$toggles[ $key ]
+				);
+			}
 			$sections[ $section ]['fields'][ $key ] = $field;
 		}
 		foreach ( $sections as $sec => &$s ) {
@@ -97,6 +104,39 @@ final class Plugin {
 				'sections' => $sections,
 			],
 		];
+	}
+
+	/**
+	 * Bedingte Felder pro Element: Selectwert → sichtbare Felder.
+	 * Felder, die unter keiner Option des Selects gelistet sind,
+	 * bleiben immer sichtbar (Beaver-Builder-toggle-Semantik).
+	 *
+	 * @return array<string,array<string,array<int,string>>>
+	 */
+	private static function field_toggles( string $element_key ): array {
+		$map = [
+			'events'    => [
+				'layout'     => [
+					'list'     => [ 'style', 'month_separator' ],
+					'grid'     => [ 'grid_style', 'columns', 'month_separator' ],
+					'carousel' => [ 'carousel_variant', 'carousel_autoplay', 'columns' ],
+				],
+				'color_mode' => [ 'custom' => [ 'color_primary', 'color_text', 'color_bg' ] ],
+			],
+			'calendar'  => [
+				'color_mode' => [ 'custom' => [ 'color_primary', 'color_text', 'color_bg' ] ],
+			],
+			'countdown' => [
+				'color_mode' => [ 'custom' => [ 'color_primary', 'color_text', 'color_bg' ] ],
+			],
+			'groups'    => [
+				'layout' => [
+					'grid' => [ 'columns' ],
+					'list' => [],
+				],
+			],
+		];
+		return $map[ $element_key ] ?? [];
 	}
 
 	private static function suite_active(): bool {
