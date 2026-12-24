@@ -61,7 +61,15 @@ final class Plugin {
 		foreach ( $el['fields'] as $key => $def ) {
 			$section = strtolower( $def['group'] );
 			$field   = [ 'label' => $def['label'] ];
-			switch ( $def['type'] ) {
+			$dynamic = self::dynamic_options( $key );
+			if ( null !== $dynamic ) {
+				$field['type']         = 'select';
+				$field['options']      = $dynamic;
+				$field['multi-select'] = true;
+				$field['label']        = 'calendar' === $key
+					? __( 'Calendars', 'oikode-ct-beaver-builder' )
+					: __( 'Tags', 'oikode-ct-beaver-builder' );
+			} else switch ( $def['type'] ) {
 				case 'select':
 					$field['type']    = 'select';
 					$field['options'] = $def['options'];
@@ -137,6 +145,36 @@ final class Plugin {
 			],
 		];
 		return $map[ $element_key ] ?? [];
+	}
+
+	/**
+	 * Dynamische Optionslisten aus den synchronisierten Suite-Daten.
+	 * Multi-Select liefert kommagetrennte Werte – wie der Shortcode-Filter.
+	 *
+	 * @return array<string,string>|null null = Textfeld-Fallback behalten
+	 */
+	private static function dynamic_options( string $key ): ?array {
+		switch ( $key ) {
+			case 'calendar':
+				if ( ! class_exists( \Oikode\CtSuite\Sync\CalendarsRepository::class ) ) {
+					return null;
+				}
+				$opts = [];
+				foreach ( ( new \Oikode\CtSuite\Sync\CalendarsRepository() )->all() as $c ) {
+					$opts[ (string) $c->calendar_id ] = $c->name;
+				}
+				return $opts ?: null;
+			case 'tags':
+				if ( ! class_exists( \Oikode\CtSuite\Sync\EventsRepository::class ) ) {
+					return null;
+				}
+				$opts = [];
+				foreach ( ( new \Oikode\CtSuite\Sync\EventsRepository() )->distinct_tags() as $t ) {
+					$opts[ $t ] = $t;
+				}
+				return $opts ?: null;
+		}
+		return null;
 	}
 
 	private static function suite_active(): bool {
