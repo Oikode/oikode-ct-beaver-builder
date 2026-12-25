@@ -34,6 +34,7 @@ final class Plugin {
 		add_action( 'init', [ $this, 'register_modules' ] );
 		add_action( 'admin_notices', [ $this, 'maybe_dependency_notice' ] );
 		add_action( 'wp_enqueue_scripts', [ $this, 'patch_builder_js' ], 999 );
+		add_action( 'fl_builder_ui_enqueue_scripts', [ $this, 'patch_builder_js' ], 20 );
 	}
 
 	public function load_textdomain(): void {
@@ -59,11 +60,15 @@ final class Plugin {
 	 * (leere Zeile, veralteter Wert) -> JS-Fehler, Settings-Dialog oeffnet nicht.
 	 */
 	public function patch_builder_js(): void {
-		wp_add_inline_script(
-			'fl-builder',
-			'(function(){var F=window.FLBuilderSettingsForms;if(F&&F.escapeHTML){var o=F.escapeHTML;F.escapeHTML=function(s){return o.call(this,null==s?"":s);};}})();',
-			'after'
-		);
+		// 'fl-builder-ui-settings-forms' = Debug-Handle; im Produktivmodus ist
+		// FLBuilderSettingsForms im Bundle 'fl-builder-min' enthalten.
+		foreach ( [ 'fl-builder-min', 'fl-builder-ui-settings-forms' ] as $handle ) {
+			wp_add_inline_script(
+				$handle,
+				'(function(){var F=window.FLBuilderSettingsForms;if(F&&F.escapeHTML){var o=F.escapeHTML;F.escapeHTML=function(s){return o.call(this,null==s?"":s);};}})();',
+				'after'
+			);
+		}
 	}
 
 	/**
