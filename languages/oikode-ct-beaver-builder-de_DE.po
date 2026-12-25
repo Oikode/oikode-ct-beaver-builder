@@ -286,3 +286,21 @@ msgstr "Tags"
 
 msgid "Groups"
 msgstr "Gruppen"
+
+msgid "Oikode ChurchTools Suite – Beaver Builder"
+msgstr "Oikode ChurchTools Suite – Beaver Builder"
+
+msgid "Beaver-Builder-Module für die Oikode ChurchTools Integration Suite – Termine, Kalender, Countdown und Gruppen direkt im Beaver Builder."
+msgstr "Beaver-Builder-Module für die Oikode ChurchTools Integration Suite – Termine, Kalender, Countdown und Gruppen direkt im Beaver Builder."
+
+msgid "Oikode"
+msgstr "Oikode"
+
+msgid "Event info / click action"
+msgstr "Event-Info / Klick-Aktion"
+
+msgid "Oikode ChurchTools Suite – Beaver Builder: Das Hauptplugin „Oikode ChurchTools Integration Suite\" ist nicht aktiv – die Module rendern nichts."
+msgstr "Oikode ChurchTools Suite – Beaver Builder: Das Hauptplugin „Oikode ChurchTools Integration Suite\" ist nicht aktiv – die Module rendern nichts."
+
+msgid "Oikode ChurchTools Suite – Beaver Builder: Beaver Builder wurde nicht gefunden."
+msgstr "Oikode ChurchTools Suite – Beaver Builder: Beaver Builder wurde nicht gefunden."
