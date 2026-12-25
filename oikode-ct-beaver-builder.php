@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Oikode ChurchTools Suite – Beaver Builder
  * Description:       Beaver-Builder-Module für die Oikode ChurchTools Integration Suite – Termine, Kalender, Countdown und Gruppen direkt im Beaver Builder.
- * Version:           0.1.1
+ * Version:           0.2.0
  * Requires at least: 6.4
  * Requires PHP:      8.2
  * Author:            Oikode
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'OKCTBV_VERSION', '0.1.1' );
+define( 'OKCTBV_VERSION', '0.2.0' );
 define( 'OKCTBV_FILE', __FILE__ );
 define( 'OKCTBV_DIR', plugin_dir_path( __FILE__ ) );
 define( 'OKCTBV_URL', plugin_dir_url( __FILE__ ) );

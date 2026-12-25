@@ -283,3 +283,6 @@ msgstr "Kalender"
 
 msgid "Tags"
 msgstr "Tags"
+
+msgid "Groups"
+msgstr "Gruppen"
