@@ -46,7 +46,18 @@ final class Renderer {
 			if ( isset( $raw['hex'] ) || isset( $raw['rgb'] ) ) {
 				$raw = $raw['hex'] ?? $raw['rgb'];
 			} else {
-				$raw = implode( ',', array_map( 'strval', $raw ) );
+				// form+multiple-Zeilen: [{feld: wert}, ...] -> Wert je Zeile; Listen -> direkt
+				$vals = array_map(
+					function ( $r ) {
+						if ( is_array( $r ) || is_object( $r ) ) {
+							$r = (array) $r;
+							return (string) reset( $r );
+						}
+						return (string) $r;
+					},
+					$raw
+				);
+				$raw  = implode( ',', $vals );
 			}
 		}
 		$value = trim( (string) $raw );

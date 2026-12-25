@@ -46,8 +46,42 @@ final class Plugin {
 		if ( ! class_exists( 'FLBuilder' ) || ! self::suite_active() ) {
 			return;
 		}
+		self::register_dynamic_forms();
 		foreach ( self::MODULES as $key => $class ) {
 			\FLBuilder::register_module( $class, self::module_settings( $key ) );
+		}
+	}
+
+	/**
+	 * Sub-Forms fuer dynamische Mehrfach-Felder registrieren:
+	 * form+multiple rendert eine Liste, jede Zeile per Icon loeschbar.
+	 */
+	private static function register_dynamic_forms(): void {
+		foreach ( [ 'calendar' => 'Calendars', 'tags' => 'Tags', 'ids' => 'Groups' ] as $key => $title ) {
+			$options = self::dynamic_options( $key );
+			if ( null === $options ) {
+				continue;
+			}
+			\FLBuilderModel::register_settings_form( 'okctbv_' . $key . '_form', [
+				'title' => __( $title, 'oikode-ct-beaver-builder' ),
+				'tabs'  => [
+					'general' => [
+						'title'    => __( 'General', 'oikode-ct-beaver-builder' ),
+						'sections' => [
+							'general' => [
+								'title'  => '',
+								'fields' => [
+									$key => [
+										'type'    => 'select',
+										'label'   => __( $title, 'oikode-ct-beaver-builder' ),
+										'options' => $options,
+									],
+								],
+							],
+						],
+					],
+				],
+			] );
 		}
 	}
 
@@ -63,12 +97,13 @@ final class Plugin {
 			$field   = [ 'label' => $def['label'] ];
 			$dynamic = self::dynamic_options( $key );
 			if ( null !== $dynamic ) {
-				$field['type']         = 'button-group';
-				$field['options']      = $dynamic;
-				$field['multi-select'] = true;
+				$field['type']         = 'form';
+				$field['form']         = 'okctbv_' . $key . '_form';
+				$field['preview_text'] = $key;
+				$field['multiple']     = true;
 				$field['label']        = 'calendar' === $key
 					? __( 'Calendars', 'oikode-ct-beaver-builder' )
-					: __( 'Tags', 'oikode-ct-beaver-builder' );
+					: ( 'ids' === $key ? __( 'Groups', 'oikode-ct-beaver-builder' ) : __( 'Tags', 'oikode-ct-beaver-builder' ) );
 			} else switch ( $def['type'] ) {
 				case 'select':
 					$field['type']    = 'select';
@@ -171,6 +206,15 @@ final class Plugin {
 				$opts = [];
 				foreach ( ( new \Oikode\CtSuite\Sync\EventsRepository() )->distinct_tags() as $t ) {
 					$opts[ $t ] = $t;
+				}
+				return $opts ?: null;
+			case 'ids':
+				if ( ! class_exists( \Oikode\CtSuite\Sync\GroupsRepository::class ) ) {
+					return null;
+				}
+				$opts = [];
+				foreach ( ( new \Oikode\CtSuite\Sync\GroupsRepository() )->all() as $g ) {
+					$opts[ (string) $g->group_id ] = $g->name;
 				}
 				return $opts ?: null;
 		}
