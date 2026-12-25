@@ -43,8 +43,11 @@ final class Renderer {
 			return null;
 		}
 		if ( is_array( $raw ) ) {
-			// z. B. Bricks-Color-Picker liefert ['hex' => '#…']
-			$raw = $raw['hex'] ?? $raw['rgb'] ?? reset( $raw );
+			if ( isset( $raw['hex'] ) || isset( $raw['rgb'] ) ) {
+				$raw = $raw['hex'] ?? $raw['rgb'];
+			} else {
+				$raw = implode( ',', array_map( 'strval', $raw ) );
+			}
 		}
 		$value = trim( (string) $raw );
 		if ( 'yesno' === $def['type'] ) {
