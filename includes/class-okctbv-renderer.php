@@ -29,7 +29,8 @@ final class Renderer {
 			if ( null === $value ) {
 				continue;
 			}
-			$parts .= sprintf( ' %s="%s"', $key, esc_attr( $value ) );
+			$attr   = isset( $def['attr'] ) ? (string) $def['attr'] : $key;
+			$parts .= sprintf( ' %s="%s"', $attr, esc_attr( $value ) );
 		}
 		return do_shortcode( '[' . $el['shortcode'] . $parts . ']' );
 	}

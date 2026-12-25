@@ -18,6 +18,7 @@ final class Plugin {
 		'calendar'  => CalendarModule::class,
 		'countdown' => CountdownModule::class,
 		'groups'    => GroupsModule::class,
+		'preset'    => PresetModule::class,
 	];
 
 	private function __construct() {}
@@ -115,7 +116,7 @@ final class Plugin {
 			$section = strtolower( $def['group'] );
 			$field   = [ 'label' => $def['label'] ];
 			$dynamic = self::dynamic_options( $key );
-			if ( null !== $dynamic ) {
+			if ( null !== $dynamic && in_array( $key, [ 'calendar', 'tags', 'ids' ], true ) ) {
 				$field['type']         = 'form';
 				$field['form']         = 'okctbv_' . $key . '_form';
 				$field['preview_text'] = $key;
@@ -126,7 +127,7 @@ final class Plugin {
 			} else switch ( $def['type'] ) {
 				case 'select':
 					$field['type']    = 'select';
-					$field['options'] = $def['options'];
+					$field['options'] = null !== $dynamic ? $dynamic : $def['options'];
 					$field['default'] = $def['default'];
 					break;
 				case 'yesno':
@@ -234,6 +235,15 @@ final class Plugin {
 				$opts = [];
 				foreach ( ( new \Oikode\CtSuite\Sync\GroupsRepository() )->all() as $g ) {
 					$opts[ (string) $g->group_id ] = $g->name;
+				}
+				return $opts ?: null;
+			case 'preset':
+				if ( ! function_exists( 'okcts_get_presets' ) ) {
+					return null;
+				}
+				$opts = [];
+				foreach ( okcts_get_presets() as $p ) {
+					$opts[ (string) $p['id'] ] = (string) $p['name'];
 				}
 				return $opts ?: null;
 		}

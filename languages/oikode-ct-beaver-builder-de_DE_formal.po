@@ -304,3 +304,12 @@ msgstr "Oikode ChurchTools Suite – Beaver Builder: Das Hauptplugin „Oikode C
 
 msgid "Oikode ChurchTools Suite – Beaver Builder: Beaver Builder wurde nicht gefunden."
 msgstr "Oikode ChurchTools Suite – Beaver Builder: Beaver Builder wurde nicht gefunden."
+
+msgid "CT Preset"
+msgstr "CT Preset"
+
+msgid "Renders a preset saved in the preset manager"
+msgstr "Rendert ein im Preset-Manager gespeichertes Preset"
+
+msgid "Preset"
+msgstr "Preset"

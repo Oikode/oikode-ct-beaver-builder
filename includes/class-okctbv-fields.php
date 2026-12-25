@@ -162,6 +162,15 @@ final class Fields {
 					'id'    => [ 'type' => 'number', 'group' => 'Content', 'label' => __( 'Event ID (0 = next event)', 'oikode-ct-beaver-builder' ), 'default' => '0' ],
 				], self::filter_fields(), self::event_display_fields(), self::style_fields() ),
 			],
+			'preset'   => [
+				'name'        => __( 'CT Preset', 'oikode-ct-beaver-builder' ),
+				'description' => __( 'Renders a preset saved in the preset manager', 'oikode-ct-beaver-builder' ),
+				'shortcode'   => 'okcts_preset',
+				'fields'      => [
+					'preset' => [ 'type' => 'select', 'group' => 'Content', 'label' => __( 'Preset', 'oikode-ct-beaver-builder' ), 'default' => '', 'attr' => 'id', 'options' => [] ],
+					'class'  => [ 'type' => 'text', 'group' => 'Style', 'label' => __( 'CSS class', 'oikode-ct-beaver-builder' ), 'default' => '' ],
+				],
+			],
 			'groups'   => [
 				'name'        => __( 'CT Groups', 'oikode-ct-beaver-builder' ),
 				'description' => __( 'ChurchTools groups as grid or list', 'oikode-ct-beaver-builder' ),
