@@ -42,6 +42,9 @@ final class Renderer {
 		if ( null === $raw ) {
 			return null;
 		}
+		if ( is_object( $raw ) ) {
+			$raw = (array) $raw;
+		}
 		if ( is_array( $raw ) ) {
 			if ( isset( $raw['hex'] ) || isset( $raw['rgb'] ) ) {
 				$raw = $raw['hex'] ?? $raw['rgb'];
