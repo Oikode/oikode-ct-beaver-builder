@@ -3,7 +3,7 @@ Contributors: oikode
 Tags: churchtools, beaver builder, events, calendar
 Requires at least: 6.4
 Requires PHP: 8.2
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 License: GPLv3 or later
 
 Beaver-Builder-Module für die Oikode ChurchTools Integration Suite – Termine, Kalender, Countdown und Gruppen direkt im Beaver Builder.
@@ -17,6 +17,10 @@ Die Ausgabe entspricht den Blöcken und Shortcodes der Suite (gleiche Daten, gle
 Benötigt: Beaver Builder (Lite oder Pro) + Oikode ChurchTools Integration Suite (aktiv).
 
 == Changelog ==
+
+= 0.2.1 =
+
+* Fix: fatal error when form-list settings arrive as stdClass objects.
 
 = 0.2.0 =
 * Fix: Modul-Templates lagen im falschen Verzeichnis (include-Warnings im Builder)
