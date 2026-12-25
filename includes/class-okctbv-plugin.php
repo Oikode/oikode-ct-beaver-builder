@@ -33,6 +33,7 @@ final class Plugin {
 		add_action( 'plugins_loaded', [ $this, 'load_textdomain' ] );
 		add_action( 'init', [ $this, 'register_modules' ] );
 		add_action( 'admin_notices', [ $this, 'maybe_dependency_notice' ] );
+		add_action( 'wp_enqueue_scripts', [ $this, 'patch_builder_js' ], 999 );
 	}
 
 	public function load_textdomain(): void {
@@ -50,6 +51,19 @@ final class Plugin {
 		foreach ( self::MODULES as $key => $class ) {
 			\FLBuilder::register_module( $class, self::module_settings( $key ) );
 		}
+	}
+
+	/**
+	 * FLBuilderSettingsForms.escapeHTML toleriert keine undefined-Werte:
+	 * Das form-Feld-Template ruft es mit field.options[fehlendem-Key] auf
+	 * (leere Zeile, veralteter Wert) -> JS-Fehler, Settings-Dialog oeffnet nicht.
+	 */
+	public function patch_builder_js(): void {
+		wp_add_inline_script(
+			'fl-builder',
+			'(function(){var F=window.FLBuilderSettingsForms;if(F&&F.escapeHTML){var o=F.escapeHTML;F.escapeHTML=function(s){return o.call(this,null==s?"":s);};}})();',
+			'after'
+		);
 	}
 
 	/**
