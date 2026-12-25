@@ -1,0 +1,313 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: oikode-ct-beaver-builder\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_US\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Oikode ChurchTools Suite – Beaver Builder"
+msgstr "Oikode ChurchTools Suite – Beaver Builder"
+
+msgid "Beaver-Builder-Module für die Oikode ChurchTools Integration Suite – Termine, Kalender, Countdown und Gruppen direkt im Beaver Builder."
+msgstr "Beaver-Builder-Module für die Oikode ChurchTools Integration Suite – Termine, Kalender, Countdown und Gruppen direkt im Beaver Builder."
+
+msgid "Oikode"
+msgstr "Oikode"
+
+msgid "Show location"
+msgstr "Show location"
+
+msgid "Show map link"
+msgstr "Show map link"
+
+msgid "Show time"
+msgstr "Show time"
+
+msgid "Time range (from – to)"
+msgstr "Time range (from – to)"
+
+msgid "Show calendar name"
+msgstr "Show calendar name"
+
+msgid "Show services"
+msgstr "Show services"
+
+msgid "Show image"
+msgstr "Show image"
+
+msgid "Show tags"
+msgstr "Show tags"
+
+msgid "Show description"
+msgstr "Show description"
+
+msgid "Description source"
+msgstr "Description source"
+
+msgid "Appointment"
+msgstr "Appointment"
+
+msgid "Event"
+msgstr "Event"
+
+msgid "Both"
+msgstr "Both"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Max. description characters (0 = 20 words)"
+msgstr "Max. description characters (0 = 20 words)"
+
+msgid "Calendar IDs (comma separated)"
+msgstr "Calendar IDs (comma separated)"
+
+msgid "Tags (comma separated)"
+msgstr "Tags (comma separated)"
+
+msgid "Sort order"
+msgstr "Sort order"
+
+msgid "Ascending"
+msgstr "Ascending"
+
+msgid "Descending"
+msgstr "Descending"
+
+msgid "Past events only (archive)"
+msgstr "Past events only (archive)"
+
+msgid "Date mode"
+msgstr "Date mode"
+
+msgid "From now"
+msgstr "From now"
+
+msgid "From today"
+msgstr "From today"
+
+msgid "From (date, Y-m-d)"
+msgstr "From (date, Y-m-d)"
+
+msgid "To (date, Y-m-d)"
+msgstr "To (date, Y-m-d)"
+
+msgid "Color mode"
+msgstr "Color mode"
+
+msgid "Auto (calendar colors)"
+msgstr "Auto (calendar colors)"
+
+msgid "Calendar colors"
+msgstr "Calendar colors"
+
+msgid "Theme"
+msgstr "Theme"
+
+msgid "Custom"
+msgstr "Custom"
+
+msgid "Accent color"
+msgstr "Accent color"
+
+msgid "Text color"
+msgstr "Text color"
+
+msgid "Background color"
+msgstr "Background color"
+
+msgid "Corner radius (px)"
+msgstr "Corner radius (px)"
+
+msgid "Gap between items (px)"
+msgstr "Gap between items (px)"
+
+msgid "Custom CSS"
+msgstr "Custom CSS"
+
+msgid "CSS class"
+msgstr "CSS class"
+
+msgid "CT Events"
+msgstr "CT Events"
+
+msgid "Upcoming events as list, grid or carousel"
+msgstr "Upcoming events as list, grid or carousel"
+
+msgid "Layout"
+msgstr "Layout"
+
+msgid "List"
+msgstr "List"
+
+msgid "Grid"
+msgstr "Grid"
+
+msgid "Carousel"
+msgstr "Carousel"
+
+msgid "Number of events"
+msgstr "Number of events"
+
+msgid "List style"
+msgstr "List style"
+
+msgid "Modern"
+msgstr "Modern"
+
+msgid "Compact"
+msgstr "Compact"
+
+msgid "Minimal"
+msgstr "Minimal"
+
+msgid "Grid style"
+msgstr "Grid style"
+
+msgid "Carousel variant"
+msgstr "Carousel variant"
+
+msgid "Cards"
+msgstr "Cards"
+
+msgid "Full width"
+msgstr "Full width"
+
+msgid "Peek"
+msgstr "Peek"
+
+msgid "Autoplay (seconds, 0 = off)"
+msgstr "Autoplay (seconds, 0 = off)"
+
+msgid "Columns"
+msgstr "Columns"
+
+msgid "Month separators"
+msgstr "Month separators"
+
+msgid "Event info / click action"
+msgstr "Event info / click action"
+
+msgid "Default"
+msgstr "Default"
+
+msgid "Inline"
+msgstr "Inline"
+
+msgid "Info icon"
+msgstr "Info icon"
+
+msgid "Tooltip"
+msgstr "Tooltip"
+
+msgid "Modal on click"
+msgstr "Modal on click"
+
+msgid "None"
+msgstr "None"
+
+msgid "CT Calendar"
+msgstr "CT Calendar"
+
+msgid "Month, week or day calendar view"
+msgstr "Month, week or day calendar view"
+
+msgid "View"
+msgstr "View"
+
+msgid "Month"
+msgstr "Month"
+
+msgid "Week"
+msgstr "Week"
+
+msgid "Day"
+msgstr "Day"
+
+msgid "Anchor date (Y-m-d, empty = today)"
+msgstr "Anchor date (Y-m-d, empty = today)"
+
+msgid "Default (tooltip)"
+msgstr "Default (tooltip)"
+
+msgid "CT Countdown"
+msgstr "CT Countdown"
+
+msgid "Countdown to the next event"
+msgstr "Countdown to the next event"
+
+msgid "Style"
+msgstr "Style"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "Card"
+msgstr "Card"
+
+msgid "Ring"
+msgstr "Ring"
+
+msgid "Banner"
+msgstr "Banner"
+
+msgid "Split"
+msgstr "Split"
+
+msgid "Event ID (0 = next event)"
+msgstr "Event ID (0 = next event)"
+
+msgid "CT Preset"
+msgstr "CT Preset"
+
+msgid "Renders a preset saved in the preset manager"
+msgstr "Renders a preset saved in the preset manager"
+
+msgid "Preset"
+msgstr "Preset"
+
+msgid "CT Groups"
+msgstr "CT Groups"
+
+msgid "ChurchTools groups as grid or list"
+msgstr "ChurchTools groups as grid or list"
+
+msgid "Group IDs (comma separated, empty = all)"
+msgstr "Group IDs (comma separated, empty = all)"
+
+msgid "Max. description characters (0 = full)"
+msgstr "Max. description characters (0 = full)"
+
+msgid "Show meeting time"
+msgstr "Show meeting time"
+
+msgid "Show leaders"
+msgstr "Show leaders"
+
+msgid "Oikode ChurchTools"
+msgstr "Oikode ChurchTools"
+
+msgid "General"
+msgstr "General"
+
+msgid "Calendars"
+msgstr "Calendars"
+
+msgid "Groups"
+msgstr "Groups"
+
+msgid "Tags"
+msgstr "Tags"
+
+msgid "Yes"
+msgstr "Yes"
+
+msgid "No"
+msgstr "No"
+
+msgid "Oikode ChurchTools Suite – Beaver Builder: Das Hauptplugin „Oikode ChurchTools Integration Suite\" ist nicht aktiv – die Module rendern nichts."
+msgstr "Oikode ChurchTools Suite – Beaver Builder: Das Hauptplugin „Oikode ChurchTools Integration Suite\" ist nicht aktiv – die Module rendern nichts."
+
+msgid "Oikode ChurchTools Suite – Beaver Builder: Beaver Builder wurde nicht gefunden."
+msgstr "Oikode ChurchTools Suite – Beaver Builder: Beaver Builder wurde nicht gefunden."
+

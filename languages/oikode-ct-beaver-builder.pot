@@ -1,0 +1,445 @@
+# Copyright (C) 2026 Oikode
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Oikode ChurchTools Suite – Beaver Builder 0.2.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/oikode-ct-beaver-builder\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-25T17:45:10+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: oikode-ct-beaver-builder\n"
+
+#. Plugin Name of the plugin
+#: oikode-ct-beaver-builder.php
+msgid "Oikode ChurchTools Suite – Beaver Builder"
+msgstr ""
+
+#. Description of the plugin
+#: oikode-ct-beaver-builder.php
+msgid "Beaver-Builder-Module für die Oikode ChurchTools Integration Suite – Termine, Kalender, Countdown und Gruppen direkt im Beaver Builder."
+msgstr ""
+
+#. Author of the plugin
+#: oikode-ct-beaver-builder.php
+msgid "Oikode"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:25
+msgid "Show location"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:26
+msgid "Show map link"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:27
+msgid "Show time"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:28
+msgid "Time range (from – to)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:29
+msgid "Show calendar name"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:30
+msgid "Show services"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:31
+#: includes/class-okctbv-fields.php:187
+msgid "Show image"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:32
+msgid "Show tags"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:33
+#: includes/class-okctbv-fields.php:188
+msgid "Show description"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:34
+msgid "Description source"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:35
+msgid "Appointment"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:36
+msgid "Event"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:37
+msgid "Both"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:38
+msgid "Auto"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:40
+msgid "Max. description characters (0 = 20 words)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:46
+msgid "Calendar IDs (comma separated)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:47
+msgid "Tags (comma separated)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:48
+msgid "Sort order"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:49
+msgid "Ascending"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:50
+msgid "Descending"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:52
+msgid "Past events only (archive)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:53
+msgid "Date mode"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:54
+msgid "From now"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:55
+msgid "From today"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:57
+msgid "From (date, Y-m-d)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:58
+msgid "To (date, Y-m-d)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:64
+msgid "Color mode"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:65
+msgid "Auto (calendar colors)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:66
+msgid "Calendar colors"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:67
+msgid "Theme"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:68
+msgid "Custom"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:70
+msgid "Accent color"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:71
+msgid "Text color"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:72
+msgid "Background color"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:73
+msgid "Corner radius (px)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:74
+msgid "Gap between items (px)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:75
+msgid "Custom CSS"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:76
+#: includes/class-okctbv-fields.php:171
+#: includes/class-okctbv-fields.php:192
+msgid "CSS class"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:88
+msgid "CT Events"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:89
+msgid "Upcoming events as list, grid or carousel"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:92
+#: includes/class-okctbv-fields.php:180
+msgid "Layout"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:93
+#: includes/class-okctbv-fields.php:182
+msgid "List"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:94
+#: includes/class-okctbv-fields.php:181
+msgid "Grid"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:95
+msgid "Carousel"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:97
+msgid "Number of events"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:98
+msgid "List style"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:99
+#: includes/class-okctbv-fields.php:104
+msgid "Modern"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:100
+#: includes/class-okctbv-fields.php:105
+msgid "Compact"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:101
+#: includes/class-okctbv-fields.php:106
+#: includes/class-okctbv-fields.php:112
+#: includes/class-okctbv-fields.php:157
+msgid "Minimal"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:103
+msgid "Grid style"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:108
+msgid "Carousel variant"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:109
+msgid "Cards"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:110
+msgid "Full width"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:111
+msgid "Peek"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:114
+msgid "Autoplay (seconds, 0 = off)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:115
+#: includes/class-okctbv-fields.php:184
+msgid "Columns"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:118
+msgid "Month separators"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:119
+#: includes/class-okctbv-fields.php:140
+msgid "Event info / click action"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:120
+msgid "Default"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:121
+msgid "Inline"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:122
+#: includes/class-okctbv-fields.php:144
+msgid "Info icon"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:123
+#: includes/class-okctbv-fields.php:142
+msgid "Tooltip"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:124
+#: includes/class-okctbv-fields.php:143
+msgid "Modal on click"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:125
+#: includes/class-okctbv-fields.php:145
+msgid "None"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:130
+msgid "CT Calendar"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:131
+msgid "Month, week or day calendar view"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:134
+msgid "View"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:135
+msgid "Month"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:136
+msgid "Week"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:137
+msgid "Day"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:139
+msgid "Anchor date (Y-m-d, empty = today)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:141
+msgid "Default (tooltip)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:150
+msgid "CT Countdown"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:151
+msgid "Countdown to the next event"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:154
+msgid "Style"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:155
+msgid "Hero"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:156
+msgid "Card"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:158
+msgid "Ring"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:159
+msgid "Banner"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:160
+msgid "Split"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:162
+msgid "Event ID (0 = next event)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:166
+msgid "CT Preset"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:167
+msgid "Renders a preset saved in the preset manager"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:170
+msgid "Preset"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:175
+msgid "CT Groups"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:176
+msgid "ChurchTools groups as grid or list"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:179
+msgid "Group IDs (comma separated, empty = all)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:189
+msgid "Max. description characters (0 = full)"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:190
+msgid "Show meeting time"
+msgstr ""
+
+#: includes/class-okctbv-fields.php:191
+msgid "Show leaders"
+msgstr ""
+
+#: includes/class-okctbv-module-base.php:26
+msgid "Oikode ChurchTools"
+msgstr ""
+
+#: includes/class-okctbv-plugin.php:89
+#: includes/class-okctbv-plugin.php:166
+msgid "General"
+msgstr ""
+
+#: includes/class-okctbv-plugin.php:125
+msgid "Calendars"
+msgstr ""
+
+#: includes/class-okctbv-plugin.php:126
+msgid "Groups"
+msgstr ""
+
+#: includes/class-okctbv-plugin.php:126
+msgid "Tags"
+msgstr ""
+
+#: includes/class-okctbv-plugin.php:136
+msgid "Yes"
+msgstr ""
+
+#: includes/class-okctbv-plugin.php:137
+msgid "No"
+msgstr ""
+
+#: includes/class-okctbv-plugin.php:267
+msgid "Oikode ChurchTools Suite – Beaver Builder: Das Hauptplugin „Oikode ChurchTools Integration Suite\" ist nicht aktiv – die Module rendern nichts."
+msgstr ""
+
+#: includes/class-okctbv-plugin.php:273
+msgid "Oikode ChurchTools Suite – Beaver Builder: Beaver Builder wurde nicht gefunden."
+msgstr ""
